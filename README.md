@@ -226,3 +226,10 @@ frontend commands:
 backend commands:
 1) cd backend
 2) node server.js
+
+
+
+
+
+
+<img width="1138" height="805" alt="image" src="https://github.com/user-attachments/assets/67e4d17c-16d8-4158-be9b-401f95e8df4b" />
