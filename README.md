@@ -174,6 +174,13 @@ AMMA'S VOICE includes:
 
 # 🏗️ System Architecture
 
+
+
+<img width="1138" height="805" alt="Screenshot 2026-12-12 214057" src="https://github.com/user-attachments/assets/1c1166e0-b2f6-4652-a126-1d92a44e92b0" />
+
+
+
+
 ```text
                     ┌──────────────────────┐
                     │       USER           │
@@ -231,5 +238,3 @@ backend commands:
 
 
 
-
-<img width="1138" height="805" alt="image" src="https://github.com/user-attachments/assets/67e4d17c-16d8-4158-be9b-401f95e8df4b" />
