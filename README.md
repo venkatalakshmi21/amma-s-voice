@@ -1,240 +1,338 @@
 # 🎙️ AMMA'S VOICE
 
-### Learn. Listen. Speak with Confidence.
+### Adaptive Telugu-English Voice Learning Assistant
 
-AMMA'S VOICE is a voice-first Telugu-English learning assistant designed to help users improve their English speaking and pronunciation skills through adaptive learning, voice interaction, Telugu explanations, and personalized feedback.
+**Learn. Listen. Speak with Confidence.**
 
-The project is inspired by the traditional way mothers teach and guide children patiently. AMMA'S VOICE brings that supportive learning experience into a modern digital platform.
+AMMA'S VOICE is an adaptive, voice-based English learning platform designed to help Telugu-speaking learners improve their English pronunciation, speaking confidence, and communication skills.
+
+The application combines English text-to-speech, speech recognition, Telugu explanations, pronunciation analysis, and adaptive learning techniques to create an interactive learning experience.
+
+The idea is inspired by the supportive way a mother teaches a child—with patience, encouragement, and personalized guidance.
 
 ---
-
-<img width="1626" height="935" alt="Screenshot 2026-09-06 213618" src="https://github.com/user-attachments/assets/f344afd3-f9aa-4125-a489-1350d4a1eec8" />
-
 
 ## 🌟 Project Overview
 
-Many learners understand English but hesitate to speak because of pronunciation difficulties, lack of confidence, and limited access to personalized guidance.
+Many people understand English but hesitate to speak because of pronunciation difficulties, lack of confidence, and limited opportunities for speaking practice.
 
-AMMA'S VOICE provides an interactive learning environment where users can:
+AMMA'S VOICE addresses this problem through a bilingual learning environment where users can listen, understand, speak, and practice English at their own pace.
 
-- Listen to English phrases
-- Understand Telugu meanings
-- Practice speaking using voice recognition
-- Receive pronunciation scores
-- Identify difficult words
-- Get adaptive learning recommendations
-- Learn at a comfortable speed
+### 🎯 Problem Statement
 
-The system adapts its learning strategy based on the learner's performance and feedback.
+Traditional English learning platforms often emphasize grammar and written exercises rather than practical speaking skills.
 
----
+Telugu-speaking learners may face challenges such as:
 
-# 🎯 Problem Statement
+- Difficulty pronouncing English words correctly.
+- Lack of confidence while speaking English.
+- Difficulty understanding unfamiliar English phrases.
+- Limited access to personalized speaking feedback.
+- Lack of interactive Telugu-supported learning resources.
 
-Traditional English learning platforms often focus heavily on grammar and text-based learning. Many Telugu-speaking learners face difficulties in:
+### 💡 Our Solution
 
-- Pronouncing English words correctly
-- Understanding English meanings
-- Speaking confidently
-- Receiving personalized feedback
-- Practicing at their own learning speed
-
-There is a need for a simple, voice-first learning platform that combines Telugu explanations with English speaking practice.
+AMMA'S VOICE provides an interactive learning assistant that combines voice technology and bilingual explanations to make English speaking practice easier and more accessible.
 
 ---
 
-# 💡 Proposed Solution
+## ✨ Key Features
 
-AMMA'S VOICE is an adaptive Telugu-English voice learning assistant that helps users learn English through listening, speaking, and practicing.
+### 1. 🗣️ Voice-Based Learning
 
-The system provides:
+- Listen to English phrases using Text-to-Speech.
+- Practice speaking through microphone input.
+- Interact with the application using voice.
+- Adjust speech speed for comfortable learning.
 
-1. English phrase learning
-2. Telugu meaning explanations
-3. Speech recognition
-4. Pronunciation analysis
-5. Difficult word assistance
-6. Adaptive learning strategies
-7. Personalized feedback
-8. Learning progress tracking
+### 2. 🌐 Telugu-English Learning
 
----
+- Understand English phrases through Telugu meanings.
+- Learn using bilingual explanations.
+- Switch between Telugu and English interface languages.
+- Improve vocabulary through practical examples.
 
-<img width="1136" height="378" alt="Screenshot 2026-09-06 213649" src="https://github.com/user-attachments/assets/23c0bf12-9101-4eed-b669-49c832cbce2e" />
+### 3. 🎧 Pronunciation Analysis
 
+- Recognize spoken sentences.
+- Compare recognized speech with target phrases.
+- Calculate pronunciation performance scores.
+- Identify correctly recognized and difficult words.
+- Provide feedback to improve speaking.
 
+### 4. 🧠 Adaptive Learning Engine
 
-# 🚀 Key Features
+The application adjusts learning difficulty according to user performance.
 
-## 🗣️ Voice-Based English Learning
+Available learning approaches include:
 
-Users can listen to English phrases and practice speaking them.
+- ⚡ Normal Learning – Regular speaking practice.
+- 🎧 Slow Learning – Reduced speech speed.
+- 🐢 Deep Practice – Additional practice for difficult phrases.
 
-- English Text-to-Speech
-- Speech Recognition
-- Voice interaction
-- Adjustable learning speed
+### 5. 🔤 Difficult Word Assistant
 
----
+- Practice individual English words.
+- Enter difficult words manually.
+- Use microphone input for speaking practice.
+- Listen to word pronunciation.
+- Repeat difficult words for better understanding.
 
-<img width="1117" height="400" alt="Screenshot 2026-09-06 213709" src="https://github.com/user-attachments/assets/4c96525c-acb7-4003-98ca-585e77e31bb8" />
+### 6. 📊 Learning Progress Tracking
 
+Monitor learning activities through:
 
-## 🌐 Telugu-English Learning
+- Total phrases.
+- Practiced phrases.
+- Understood phrases.
+- Partially understood phrases.
+- Phrases requiring additional practice.
+- Average pronunciation score.
 
-The platform supports bilingual learning.
+### 7. 🎨 Interactive User Interface
 
-Users can:
-
-- View English phrases
-- Listen to Telugu meanings
-- Learn through Telugu + English explanations
-- Switch between English and Telugu interface languages
-
----
-
-## 🎯 Pronunciation Analysis
-
-The system analyzes the spoken sentence by comparing the recognized speech with the target phrase.
-
-Features include:
-
-- Pronunciation score
-- Word-level analysis
-- Correct word detection
-- Difficult word identification
-- Personalized learning feedback
-
----
-
-## 🧠 Adaptive Learning Engine
-
-AMMA'S VOICE adapts based on user feedback.
-
-The learning engine can recommend:
-
-- ⚡ Normal Learning
-- 🎧 Slow Learning
-- 🐢 Deep Practice
-
-Voice speed is adjusted based on the learner's difficulty level.
+- Modern landing page.
+- Responsive learning dashboard.
+- Light and dark themes.
+- Telugu-English language toggle.
+- Learning session completion report.
+- User-friendly navigation.
 
 ---
 
-## 🔤 Difficult Word Assistant
+## 🛠️ Technology Stack
 
-Users can practice difficult English words separately.
-
-Users can:
-
-- Type a difficult word
-- Speak a difficult word using the microphone
-- Listen to the pronunciation
-- Repeat the word multiple times
-
----
-
-<img width="842" height="266" alt="Screenshot 2026-09-06 214523" src="https://github.com/user-attachments/assets/fa49cc6f-b804-4abe-8ae0-d081bb167cdf" />
-
-
-
-## 📊 Learning Progress Tracking
-
-The application tracks:
-
-- Understood phrases
-- Partially understood phrases
-- Phrases requiring more practice
-- Total phrases
-- Practiced phrases
-- Pronunciation performance
-- Average pronunciation score
-
-<img width="835" height="782" alt="Screenshot 2026-09-06 214618" src="https://github.com/user-attachments/assets/308e16ee-6d0d-4fd0-aeef-1c4eb1a44ad6" />
-
-
-<img width="1024" height="559" alt="learning flow image" src="https://github.com/user-attachments/assets/55f444a4-3cee-4e64-ba82-c9d02e392112" />
-
+| Category                  | Technologies                   |
+| ------------------------- | ------------------------------ |
+| Frontend                  | React.js, Vite                 |
+| Programming Language      | JavaScript                     |
+| Styling                   | CSS                            |
+| Backend                   | Node.js, Express.js            |
+| API Communication         | Axios                          |
+| Text-to-Speech            | Rime AI                        |
+| Speech Recognition        | Browser Speech Recognition API |
+| Environment Configuration | dotenv                         |
+| Cross-Origin Requests     | CORS                           |
+| Version Control           | Git and GitHub                 |
 
 ---
 
-## 🎨 Modern User Interface
+## 🏗️ System Architecture
 
-AMMA'S VOICE includes:
-
-- Professional landing page
-- Custom branding
-- Telugu/English language toggle
-- Dark/Light mode
-- Voice-learning dashboard
-- Session completion report
-- Responsive design
-
----
-
-# 🏗️ System Architecture
-
-
-
-<img width="1138" height="805" alt="Screenshot 2026-12-12 214057" src="https://github.com/user-attachments/assets/1c1166e0-b2f6-4652-a126-1d92a44e92b0" />
-
-
-
+The application follows a frontend-backend architecture.
 
 ```text
-                    ┌──────────────────────┐
-                    │       USER           │
-                    │  Telugu/English      │
-                    └──────────┬───────────┘
-                               │
-                               ▼
-                ┌──────────────────────────┐
-                │      REACT FRONTEND      │
-                │                          │
-                │ • Landing Page           │
-                │ • Learning Dashboard     │
-                │ • Language Toggle        │
-                │ • Theme Toggle           │
-                │ • Progress Tracking      │
-                └────────────┬─────────────┘
-                             │
-          ┌──────────────────┼──────────────────┐
-          │                  │                  │
-          ▼                  ▼                  ▼
- ┌────────────────┐ ┌────────────────┐ ┌──────────────────┐
- │ Speech Engine  │ │ Adaptive Engine│ │ Pronunciation    │
- │                │ │                │ │ Analysis         │
- │ • Text-to-Speech│ │ • Difficulty   │ │ • Speech-to-Text │
- │ • Telugu Voice │ │ • Speed Control│ │ • Word Matching  │
- └────────────────┘ └────────────────┘ └──────────────────┘
-          │                  │                  │
-          └──────────────────┼──────────────────┘
-                             │
-                             ▼
-                  ┌─────────────────────┐
-                  │   BACKEND SERVER    │
-                  │                     │
-                  │ • Voice Processing  │
-                  │ • API Services      │
-                  └─────────────────────┘
-<img width="552" height="896" alt="Screenshot 2026-09-06 214910" src="https://github.com/user-attachments/assets/a9ed5a5c-c79e-4924-b19c-c2f818122362" />
+             USER
+               |
+               v
+       REACT FRONTEND
+               |
+       +-------+-------+
+       |       |       |
+       v       v       v
+    Speech  Adaptive  Learning
+    Input    Engine   Dashboard
+       |       |       |
+       +-------+-------+
+               |
+               v
+        EXPRESS BACKEND
+               |
+               v
+            RIME AI
+               |
+               v
+        GENERATED AUDIO
+               |
+               v
+        USER LISTENS
+```
 
+The frontend handles user interaction, learning activities, and progress display.
 
+The Express backend manages API requests and communicates with the Rime AI Text-to-Speech service.
 
+---
 
-local host deployment :  http://localhost:5173/
+## 📂 Project Structure
 
-frontend commands:
-1) cd ammas-voice
-2) Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
-3) npm run dev
+```text
+amma-s-voice/
+│
+├── public/
+│
+├── src/
+│
+├── App.jsx
+├── App.css
+├── index.css
+├── main.jsx
+│
+├── server.js
+├── adaptiveEngine.js
+├── speechRecognition.js
+├── phrases.js
+│
+├── index.html
+├── vite.config.js
+│
+├── package.json
+├── package-lock.json
+├── .gitignore
+├── .env
+│
+└── README.md
+```
 
+*Note: This is a logical overview. Update the directory tree to match the final repository structure.*
 
-backend commands:
-1) cd backend
-2) node server.js
+---
 
+## ⚙️ Installation and Setup
 
+### Prerequisites
 
+Make sure you have installed:
 
+- Node.js
+- npm
+- Git
+- A modern web browser with microphone support
+- Rime AI API credentials
 
+### Step 1: Clone the Repository
+
+```bash
+git clone https://github.com/venkatalakshmi21/amma-s-voice.git
+```
+
+### Step 2: Navigate to the Project
+
+```bash
+cd amma-s-voice
+```
+
+### Step 3: Install Dependencies
+
+```bash
+npm install
+```
+
+### Step 4: Configure Environment Variables
+
+Create a `.env` file in the backend project directory.
+
+```env
+PORT=5000
+RIME_API_KEY=your_rime_api_key
+```
+
+Replace `your_rime_api_key` with your actual API key.
+
+**Important:** Never upload API keys or other secrets to GitHub.
+
+### Step 5: Start the Backend
+
+```bash
+npm start
+```
+
+The backend runs at:
+
+```text
+http://localhost:5000
+```
+
+### Step 6: Start the Frontend
+
+Open another terminal in the frontend project directory and run:
+
+```bash
+npm install
+npm run dev
+```
+
+The frontend is available at:
+
+```text
+http://localhost:5173
+```
+
+*Setup note: Configure the frontend and backend dependencies and scripts according to their respective package.json files. The current repository should be checked for the frontend's Vite setup before using these commands.*
+
+---
+
+## 🔐 Environment Variables
+
+| Variable     | Description                    |
+| ------------ | ------------------------------ |
+| PORT         | Backend server port            |
+| RIME_API_KEY | Authentication key for Rime AI |
+
+Keep your environment variables private.
+
+---
+
+## 🚀 Future Enhancements
+
+The following improvements can make AMMA'S VOICE more powerful:
+
+- AI-powered pronunciation evaluation.
+- More accurate Telugu pronunciation and explanations.
+- Personalized learning paths.
+- Daily speaking challenges.
+- Advanced vocabulary-building exercises.
+- User authentication and individual learning profiles.
+- Long-term learning progress storage.
+- Additional Indian language support.
+- Offline learning capabilities.
+
+---
+
+## 🎯 Project Objectives
+
+- Make English speaking practice accessible to Telugu-speaking learners.
+- Improve pronunciation through voice-based interaction.
+- Reduce hesitation and build speaking confidence.
+- Provide personalized learning experiences.
+- Combine modern AI voice technology with bilingual education.
+
+---
+
+## 👩‍💻 Project Information
+
+**Project Name:** AMMA'S VOICE
+
+**Category:** AI-Based Learning / EdTech
+
+**Domain:** Voice Technology and Language Learning
+
+**Developer:** Venkata Lakshmi Ambugam
+
+**GitHub:** [venkatalakshmi21](https://github.com/venkatalakshmi21)
+
+**Repository:** [AMMA'S VOICE](https://github.com/venkatalakshmi21/amma-s-voice)
+
+---
+
+## 🤝 Contributing
+
+Contributions, suggestions, and feedback are welcome!
+
+If you would like to improve this project:
+
+1. Fork the repository.
+2. Create a new feature branch.
+3. Make your changes.
+4. Commit your changes.
+5. Submit a Pull Request.
+
+---
+
+## 📜 License
+
+This project is currently available for educational and learning purposes. A formal open-source license can be added to define reuse and distribution permissions.
+
+---
+
+\<p align="center">   \<b>AMMA'S VOICE\</b>\<br>   Learn with Patience. Practice with Confidence. Speak Without Fear. ❤️ \</p>
